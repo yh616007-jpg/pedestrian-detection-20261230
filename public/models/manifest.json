@@ -1,0 +1,74 @@
+{
+  "finetuned": {
+    "chunks": [
+      {
+        "url": "models/finetuned.00.bin",
+        "bytes": 8388608,
+        "sha256": "3ea094784e2688c2410724810bdd7a9e958635b1b210eecd386e87bba3a5fb64"
+      },
+      {
+        "url": "models/finetuned.01.bin",
+        "bytes": 8388608,
+        "sha256": "d19df6e1f749f0fdf3fa6e46bd90de0dab291cb7c691e02c139872c8b7aece3f"
+      },
+      {
+        "url": "models/finetuned.02.bin",
+        "bytes": 8388608,
+        "sha256": "c8e683721b81b89c96f41c4034f9b0f478448b74460f8c189a77c384bc72e3a2"
+      },
+      {
+        "url": "models/finetuned.03.bin",
+        "bytes": 8388608,
+        "sha256": "6cd3982a146c29ad162828c9648bfea8e2286e5f009fd93cec5da5f5b1b8b3ee"
+      },
+      {
+        "url": "models/finetuned.04.bin",
+        "bytes": 4187725,
+        "sha256": "8b900b3c0730e1aff2004f5544408a53c091b69b8648377243962ac92f790b53"
+      }
+    ],
+    "sha256": "bb3ea9f778ad83c021a24ccca2a5d982097f1300c821366335b14b86a0f403c6",
+    "bytes": 37742157
+  },
+  "original": {
+    "chunks": [
+      {
+        "url": "models/original.00.bin",
+        "bytes": 8388608,
+        "sha256": "116541ee81fd874389de19466249fc270631d451375913b9ee1c229e376ad74e"
+      },
+      {
+        "url": "models/original.01.bin",
+        "bytes": 8388608,
+        "sha256": "2c81597bd32701fc953b269fecd46e71355a8fc98e1dba2ff99716799943437d"
+      },
+      {
+        "url": "models/original.02.bin",
+        "bytes": 8388608,
+        "sha256": "9947a76e6963775ec78a6536e30484e40d92112aa678b8116427a83420ff5593"
+      },
+      {
+        "url": "models/original.03.bin",
+        "bytes": 8388608,
+        "sha256": "e6b01646cd34605be348db4c920e869334b1e0d2cabab350d320b9565c23c8ad"
+      },
+      {
+        "url": "models/original.04.bin",
+        "bytes": 4311178,
+        "sha256": "20ec5c4a95d0265db68cfa556c859e44f6457a81118aee499b0f71759d1eb0a3"
+      }
+    ],
+    "sha256": "9a4c8537ac2155991b2814d734e41bfea614ceed4ff2a3c93d6d8a3813570153",
+    "bytes": 37865610
+  },
+  "hog_candidate": {
+    "url": "models/hog_candidate.npy",
+    "sha256": "934071972c4a2148660cce0a2359f658ca51d412d6b9c32a5fbbaffda503bea5",
+    "bytes": 15252
+  },
+  "hog_original": {
+    "url": "models/hog_original.npy",
+    "sha256": "5a220fc815d58bb076ed6debd28abf8f39216d192b2f1b5178df0db4cbfd657f",
+    "bytes": 15252
+  }
+}
