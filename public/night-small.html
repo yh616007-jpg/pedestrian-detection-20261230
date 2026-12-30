@@ -13,7 +13,7 @@
 .site-links a:hover{color:#f2effa;background:#20222e}.site-links a[aria-current=page]{color:#eeeaff;border-color:#544776;background:#302844}
 @media(max-width:650px){.wrap{padding-inline:13px}.site-nav .wrap{min-height:53px;gap:5px}.site-links{gap:2px}.site-links a{padding:5px;font-size:12px}.site-name{font-size:13px;gap:4px}.site-mark{width:23px;height:23px}.site-name small{display:none}}
 </style>
-<link rel="stylesheet" href="site.css?v=web-r2"><link rel="icon" href="favicon.ico"></head><body><div id="site-header"></div>
+<link rel="stylesheet" href="site.css?v=web-r3"><link rel="icon" href="favicon.ico"></head><body><div id="site-header"></div>
 <main class="wrap"><h1>补充实验：小行人补检</h1><p>同一批 10 张演示图。默认只标出变化，方便找出补回的行人、掉检和新误检。</p>
 <div class="grid">
 <section class="panel" aria-label="同图检测差异"><div class="toolbar"><label for="sample">图片 <select id="sample"></select></label><div id="modes" class="seg" aria-label="比较方式"></div></div>
@@ -85,4 +85,4 @@ function redraw(){
 for(const [key,label] of Object.entries(modes)){const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed',String(key===mode));b.onclick=()=>{mode=key;for(const x of $('modes').children)x.setAttribute('aria-pressed',String(x===b));redraw();};$('modes').append(b);}
 sel.onchange=redraw;$('small').onchange=redraw;redraw();
 if(location.hash==='#check'){$('modes').children[1].click();const a=$('delta').textContent;$('modes').children[0].click();$('small').checked=true;redraw();if(sel.options.length===10&&a.startsWith('命中')&&$('delta').textContent.startsWith('补回'))document.body.dataset.check='ok';}
-</script><script src="site.js?v=web-r2"></script></body></html>
+</script><script src="site.js?v=web-r3"></script></body></html>

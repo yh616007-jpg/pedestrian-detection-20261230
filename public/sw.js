@@ -1,5 +1,5 @@
 // AI编写：仅缓存本站静态GET资源，不缓存用户上传图片。
-const CACHE='pedestrian-web-r2-20261230',BASE=new URL('./',self.location).href;
+const CACHE='pedestrian-web-r3-20261230',BASE=new URL('./',self.location).href;
 const SHELL=['index.html','upload.html','site.css','site.js','upload.js','detect-worker.js','runtime-budget.json','samples/index.json','sealed-test-hashes.json','models/manifest.json','favicon.ico'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL.map(p=>new Request(new URL(p,BASE),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if(name.startsWith('pedestrian-')&&name!==CACHE)await caches.delete(name);await self.clients.claim();})()));

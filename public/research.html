@@ -13,9 +13,9 @@
 .site-links a:hover{color:#f2effa;background:#20222e}.site-links a[aria-current=page]{color:#eeeaff;border-color:#544776;background:#302844}
 @media(max-width:650px){.wrap{padding-inline:13px}.site-nav .wrap{min-height:53px;gap:5px}.site-links{gap:2px}.site-links a{padding:5px;font-size:12px}.site-name{font-size:13px;gap:4px}.site-mark{width:23px;height:23px}.site-name small{display:none}}
 </style>
-<link rel="stylesheet" href="site.css?v=web-r2"><link rel="icon" href="favicon.ico"></head><body><div id="site-header"></div>
+<link rel="stylesheet" href="site.css?v=web-r3"><link rel="icon" href="favicon.ico"></head><body><div id="site-header"></div>
 <main class="wrap"><div style="margin:16px 0;padding:14px;border:1px solid #544776;border-radius:10px;background:#262038"><strong>最新补充成果：YOLO迁移训练验证 AP50 71.10%</strong><p style="margin:5px 0">以下仍为原冻结200图研究结果。迁移模型只完成120图验证，不替换原正式实验。</p><a href="finetune.html">查看同十图三路对比</a>　<a href="upload.html">体验迁移模型检测</a>　</div>
-<h1>复杂交通场景下，图像增强能改善行人检测吗？</h1><p>切换雨雪、遮挡、小行人等真实场景，再比较同一张图的原图、Gamma、CLAHE 和 SSR 检测。</p>
+<h1>复杂交通场景下，图像增强能改善行人检测吗？</h1>
 <style>
 .research-grid{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:13px;margin:16px 0 22px;align-items:start}.research-info{padding:14px}.research-info h2{margin-bottom:6px}.research-info p{font-size:13px;margin-bottom:10px}.research-info .metrics-note{padding:9px;border-radius:8px;background:#28243a;color:#eee8ff}.case-top,.case-bottom{display:flex;align-items:center;justify-content:space-between;padding:8px 11px;gap:7px;flex-wrap:wrap}.case-top strong{font-size:13px}.case-bottom{font-size:12px;color:var(--sub)}.case-bottom label{display:flex;gap:5px;align-items:center}.case-bottom input{accent-color:var(--accent)}.research-frame{position:relative;aspect-ratio:16/9;background:#090b11;isolation:isolate;--split:50%}.research-frame img,.research-frame canvas{position:absolute;width:100%;height:100%;inset:0;object-fit:contain}.research-frame canvas{pointer-events:none}.research-frame .orig{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.research-frame input{appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;background:transparent;cursor:ew-resize}.research-frame input::-webkit-slider-thumb{appearance:none;height:25px;width:25px;border-radius:50%;border:2px solid white;background:#514371}.research-frame input::-moz-range-thumb{height:25px;width:25px;border-radius:50%;border:2px solid white;background:#514371}.line{position:absolute;inset:0 auto 0 var(--split);width:2px;background:white;pointer-events:none}.img-tag{position:absolute;pointer-events:none;top:9px;font-size:11px;background:#101018d9;color:white;padding:4px 7px;border-radius:5px}.img-before{left:9px}.img-after{right:9px}.flow{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--accent);margin-bottom:8px}.flow span{background:#262338;padding:3px 7px;border-radius:6px}.chart-title{margin:14px 0 8px}@media(max-width:820px){.research-grid{grid-template-columns:1fr}}
 .scene-control{display:flex;align-items:center;gap:7px}.scene-control select{background:#242632;color:var(--text);border:1px solid var(--stroke);border-radius:7px;padding:5px 6px;font:inherit;max-width:190px}
@@ -95,5 +95,5 @@ if(location.hash==='#check'){
     !$('scene-note').textContent.includes('积雪')||!$('r-summary').textContent.includes(d.scenes[3].id))document.body.dataset.check='bad-scene';
 }
 
-</script><script src="site.js?v=web-r2"></script></body></html>
+</script><script src="site.js?v=web-r3"></script></body></html>
 
